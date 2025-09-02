@@ -1,0 +1,6 @@
+@MyCleanAPI2.API_HostAddress = http://localhost:5287
+
+GET {{MyCleanAPI2.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
